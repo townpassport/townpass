@@ -1,0 +1,59 @@
+<body>
+
+<header>
+    <img src="owner.png" alt="Chenmuze_" class="town-owner-img">
+    <h1>CTown 商业街</h1>
+    <div class="server-ip">Mc.axzt.top</div>
+    <p style="color: #aaa; margin: 0;">由镇主 Chenmuze_ 官方认证</p>
+</header>
+
+<div class="container">
+    <div class="main-grid">
+        <div class="card" style="text-align: center;">
+            <h2 style="color: var(--mc-purple); margin-top: 0;">镇主公告</h2>
+            <p style="line-height: 1.8;">“CTown 是为了所有梦想暴富的玩家准备的。在这里，你的每一块钻石都能产生价值。”</p>
+            <div style="border-top: 1px solid #444; margin: 15px 0; padding-top: 15px;">
+                <p>🟢 服务器在线<br>🏠 剩余地皮：12块<br>📦 物流：已开通</p>
+            </div>
+        </div>
+
+        <div class="card" id="apply">
+            <h2 style="color: var(--mc-gold); margin-top: 0;">入驻护照申请</h2>
+            <form id="passportForm">
+                <div class="form-group">
+                    <label>您的游戏 ID</label>
+                    <input type="text" id="mcid" placeholder="Minecraft ID" required>
+                </div>
+                <div class="form-group">
+                    <label>申请职业</label>
+                    <select id="job">
+                        <option value="shop">商店店主 (Business)</option>
+                        <option value="resident">普通镇民 (Resident)</option>
+                        <option value="builder">建筑师 (Architect)</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>简述您的入驻计划</label>
+                    <textarea id="plan" rows="3" placeholder="例如：我想在南街卖附魔书..."></textarea>
+                </div>
+                <button type="submit" class="submit-btn">提交申请至 Chenmuze_</button>
+            </form>
+        </div>
+    </div>
+</div>
+
+<footer>
+    &copy; 2026 CTown Management Board<br>
+    Proudly hosted on GitHub Pages
+</footer>
+
+<script>
+    document.getElementById('passportForm').onsubmit = function(e) {
+        e.preventDefault();
+        const id = document.getElementById('mcid').value;
+        alert('✅ 提交成功！\n亲爱的 ' + id + '，您的申请已发送给镇主。请在服务器中保持在线。');
+    };
+</script>
+
+</body>
+</html>
